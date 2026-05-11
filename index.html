@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Global Inferno | সপ্তবর্ষব্যাপী যুদ্ধ (১৭৫৬–১৭৬৩)</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #0a111a;
+            font-family: 'Inter', sans-serif;
+            color: #eef2f5;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+        /* নেভি অ্যান্ড গানপাউডার থিম */
+        .section-title {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #e0c87c, #b87c4a);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            border-left: 7px solid #c8a24b;
+            padding-left: 25px;
+            margin: 60px 0 30px 0;
+        }
+        .gold-sep {
+            width: 90px;
+            height: 3px;
+            background: #c8a24b;
+            margin: 20px 0;
+        }
+        /* কার্ড স্টাইল */
+        .war-card {
+            background: rgba(15, 25, 35, 0.85);
+            backdrop-filter: blur(4px);
+            border-radius: 32px;
+            padding: 2rem;
+            border: 1px solid #2e4a62;
+            transition: all 0.25s;
+            box-shadow: 0 15px 25px -10px #00000050;
+        }
+        .war-card:hover {
+            border-color: #e2a64e;
+            transform: translateY(-6px);
+        }
+        .icon-gold {
+            font-size: 2.5rem;
+            color: #d99e48;
+            margin-bottom: 1rem;
+        }
+        .grid-3, .grid-2 {
+            display: grid;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+        .grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+        /* টেবিল স্টাইল */
+        .treaty-table {
+            background: #0e1a24;
+            border-radius: 36px;
+            padding: 1.5rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #2f5975;
+        }
+        th {
+            color: #f2c94c;
+        }
+        /* মেমরি ভল্ট */
+        .memory-vault {
+            background: #0b131ed9;
+            border-radius: 48px;
+            padding: 2.5rem;
+            margin: 70px 0;
+            border: 1px solid #c8a24b;
+            background-image: radial-gradient(circle at 10% 20%, #2c4c66 1px, transparent 1px);
+            background-size: 25px 25px;
+        }
+        .formula-badge {
+            background: #c2853a;
+            color: #0a111a;
+            border-radius: 60px;
+            padding: 8px 24px;
+            display: inline-block;
+            font-weight: bold;
+            margin: 8px 8px 0 0;
+        }
+        /* কার্টুন গাইড */
+        .cartoon-guide {
+            position: fixed;
+            bottom: 30px;
+            left: 25px;
+            z-index: 999;
+            background: #1c2f3ce0;
+            backdrop-filter: blur(10px);
+            border-radius: 60px;
+            padding: 8px 20px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            border: 1px solid #e2b456;
+            cursor: pointer;
+        }
+        .cartoon-avatar {
+            background: #b87a3c;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid #2c4d68;
+        }
+        @media (max-width: 800px) {
+            .section-title { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- কার্টুন গাইড : ডিপ্লোম্যাটিক ড্রাগন -->
+<div class="cartoon-guide" id="dragonGuide">
+    <div class="cartoon-avatar">
+        🐉⚓
+    </div>
+    <div>
+        <strong style="color:#fdcc6b;">ডিপ্লোম্যাটিক ড্রাগন</strong><br>
+        <span style="font-size: 0.7rem;">"৩-টি 'উপ' : উপনিবেশ, উল্টো জোট, উদ্ধার (মিরাকেল)"</span>
+    </div>
+</div>
+
+<!-- হিরো সেকশন -->
+<section style="min-height: 85vh; display: flex; align-items: center; background: radial-gradient(circle at 30% 20%, #14242e, #03070c);">
+    <div class="container">
+        <span style="background: #b2682c; padding: 5px 18px; border-radius: 40px;"><i class="fas fa-globe-americas"></i> ১৭৫৬ – ১৭৬৩ | প্রথম বিশ্বযুদ্ধ</span>
+        <h1 style="font-size: 4.5rem; margin: 1rem 0; line-height: 1.1;">সপ্তবর্ষব্যাপী যুদ্ধ<br>বিশদ কারণ ও বৈশ্বিক ফলাফল</h1>
+        <div class="gold-sep"></div>
+        <p style="font-size: 1.2rem; max-width: 700px;">"সাইলেশিয়া থেকে সেন্ট লরেন্স, প্লাসির থেকে প্যারিস – আগুন লেগেছিল তিন মহাদেশে। যে যুদ্ধ ব্রিটেনকে ‘মহাশক্তি’ বানিয়েছিল, আর ফ্রান্সকে এনেছিল বিপ্লবের দ্বারপ্রান্তে।"</p>
+        <div class="gold-sep" style="width: 60px;"></div>
+        <p><i class="fas fa-fort"></i> প্রুশিয়া+ব্রিটেন vs অস্ট্রিয়া+ফ্রান্স+রাশিয়া</p>
+    </div>
+</section>
+
+<main class="container">
+    <!-- কেন যুদ্ধ হলো (৩টি মূল কারণ) -->
+    <h2 class="section-title"><i class="fas fa-fire"></i> যুদ্ধের কারণ : তিনটি সূত্র</h2>
+    <div class="grid-3">
+        <div class="war-card">
+            <i class="fas fa-map-marker-alt icon-gold"></i>
+            <h3>১. সাইলেশিয়া বিতর্ক (Silesia)</h3>
+            <p>অস্ট্রিয়ার উত্তরাধিকার যুদ্ধে (১৭৪০-৪৮) প্রুশিয়ার রাজা <strong>ফ্রেডেরিক দ্য গ্রেট</strong> অস্ট্রিয়ার কাছ থেকে সাইলেশিয়া দখল করে নেয়। অস্ট্রিয়ার সম্রাজ্ঞী মারিয়া থেরেসা এই প্রদেশ পুনরুদ্ধার করতে ১৫ বছর ধরে প্রস্তুতি নেন – ফ্রান্স ও রাশিয়াকে জোট বাঁধান। সাইলেশিয়ার খনি ও বস্ত্রশিল্প ছিল অত্যন্ত মূল্যবান, তাই ঝগড়া এত তীব্র হয়।</p>
+        </div>
+        <div class="war-card">
+            <i class="fas fa-handshake icon-gold"></i>
+            <h3>২. কূটনৈতিক বিপ্লব (Diplomatic Revolution)</h3>
+            <p>ইউরোপের পুরনো জোটভুক্তি উলটে যায়:<br>
+            <strong>আগে :</strong> ব্রিটেন+অস্ট্রিয়া এবং ফ্রান্স+প্রুশিয়া<br>
+            <strong>১৭৫৬ :</strong> ব্রিটেন চলে যায় প্রুশিয়ার সাথে; অস্ট্রিয়া হাত মেলায় ফ্রান্সের সাথে। এই হঠাৎ পরিবর্তন ইউরোপকে যুদ্ধের অগ্নিকুণ্ডে ঠেলে দেয়। দুই মহাদেশীয় শক্তির এই মহাজোট একে প্রথম বৈশ্বিক যুদ্ধ বানায়।</p>
+        </div>
+        <div class="war-card">
+            <i class="fas fa-tree icon-gold"></i>
+            <h3>৩. ঔপনিবেশিক প্রতিযোগিতা (ব্রিটেন বনাম ফ্রান্স)</h3>
+            <p><strong>উত্তর আমেরিকা:</strong> ওহাইও উপত্যকা নিয়ে ফরাসি ও ব্রিটিশ বসতি স্থাপনকারীরা সংঘর্ষে লিপ্ত – ১৭৫৪ সালে ফোর্ট নিসেসিটির যুদ্ধে জর্জ ওয়াশিংটন অংশ নেন।<br>
+            <strong>ভারত:</strong> ব্রিটিশ ও ফরাসি ইস্ট ইন্ডিয়া কোম্পানি কর্ণাটিক যুদ্ধে লিপ্ত। ব্রিটেন চাইত উপনিবেশে একচেটিয়া বাণিজ্য – ফ্রান্স বাধা দেয়।</p>
+        </div>
+    </div>
+
+    <!-- যুদ্ধের মঞ্চ: তিন মহাদেশ -->
+    <h2 class="section-title"><i class="fas fa-map"></i> যুদ্ধের মঞ্চ : ইউরোপ, আমেরিকা, ভারত</h2>
+    <div class="grid-3">
+        <div class="war-card"><i class="fas fa-landmark"></i> <strong>ইউরোপ</strong> – প্রুশিয়া একা লড়াই করে অস্ট্রিয়া, ফ্রান্স, রাশিয়ার বিরুদ্ধে। প্রায় পরাজিত, কিন্তু ১৭৬২ সালে রাশিয়ার জার পিটার তৃতীয় সিংহাসনে বসে প্রুশিয়ার পক্ষ নিলে <strong>"ব্র্যান্ডেনবার্গের মিরাকেল"</strong> ঘটে। প্রুশিয়া বেঁচে যায়।</div>
+        <div class="war-card"><i class="fas fa-fort"></i> <strong>আমেরিকা</strong> – "ফ্রেঞ্চ অ্যান্ড ইন্ডিয়ান ওয়ার"। ব্রিটেন ১৭৫৯ সালে কুইবেক দখল করে (প্লেইনস অফ আব্রাহামের যুদ্ধ), ফরাসি শক্তি শেষ হয়।</div>
+        <div class="war-card"><i class="fas fa-flag-checkered"></i> <strong>ভারত</strong> – প্লাসির যুদ্ধ (১৭৫৭) মাত্র যুদ্ধের প্রাথমিক পর্ব। ১৭৬০-এর ওয়ান্ডিওয়াশের যুদ্ধে ফ্রান্স চূড়ান্তভাবে পরাজিত হয়। ভারত থেকে ফরাসি প্রায় সম্পূর্ণ উধাও।</div>
+    </div>
+
+    <!-- বিস্তারিত ফলাফল : প্যারিস চুক্তি ১৭৬৩ -->
+    <h2 class="section-title"><i class="fas fa-file-signature"></i> ফলাফল : প্যারিস চুক্তি (১০ ফেব্রুয়ারি ১৭৬৩)</h2>
+    <div class="treaty-table">
+        <table>
+            <thead style="color:#efc068;"> <tr><th>শক্তি</th><th>লাভ / ক্ষতি</th></tr> </thead>
+            <tbody>
+                <tr><td>🇬🇧 ব্রিটেন</td><td>কানাডা, ফ্লোরিডা, ওহাইও উপত্যকা, মিসিসিপির পূর্বাঞ্চল পায়; ভারতের বাণিজ্যে একচেটিয়া আধিপত্য লাভ করে। বিশ্বের শীর্ষ নৌশক্তি ও উপনিবেশিক সাম্রাজ্য হিসেবে আত্মপ্রকাশ।</td></tr>
+                <tr><td>🇫🇷 ফ্রান্স</td><td>প্রায় সব উপনিবেশ হারায়; শুধু পন্ডিচেরি ও ক্যারিবিয়ানে কয়েকটি দ্বীপ রাখে। রাজকোষ প্রায় শূন্য – এই ঋণই ফরাসি বিপ্লবের মূল চালিকাশক্তি।</td></tr>
+                <tr><td>🇵🇷 প্রুশিয়া</td><td>সাইলেশিয়া দখল করে রাখতে সক্ষম হয়। ইউরোপের একটি প্রধান সামরিক শক্তি হিসেবে স্বীকৃত।</td></tr>
+                <tr><td>🇦🇹 অস্ট্রিয়া</td><td>সাইলেশিয়া ফেরত পায়নি; ইউরোপে প্রুশিয়ার উত্থান মেনে নিতে বাধ্য।</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- পরোক্ষ প্রভাব: আমেরিকা ও ফ্রান্সের বিপ্লব -->
+    <div class="war-card" style="margin: 40px 0;">
+        <i class="fas fa-chart-line icon-gold"></i>
+        <h3>ডমিনো ইফেক্ট : যুদ্ধ কীভাবে দুটি বিপ্লবের জন্ম দিল</h3>
+        <p><strong>ব্রিটেনের ওপর ঋণের বোঝা</strong> – যুদ্ধ-পরবর্তী ঋণ শোধ করতে ব্রিটিশ সংসদ আমেরিকার উপনিবেশগুলোর ওপর স্ট্যাম্প অ্যাক্ট, চিনি আইন ও টাউনশেন্ড অ্যাক্ট আরোপ করে। উপনিবেশবাসী চিৎকার ওঠে — "No taxation without representation"। এই প্রতিবাদই ১৭৭৫ সালে আমেরিকার স্বাধীনতা যুদ্ধের সূচনা করে।</p>
+        <p><strong>ফ্রান্সের প্রতিশোধ ও দেউলিয়াত্ব</strong> – যুদ্ধে ফ্রান্স উপনিবেশ হারিয়ে অপমানিত হয়। তারা আমেরিকান বিদ্রোহীদের গোপনে সাহায্য করে (লাফায়েত, ডি গ্রাস)। এই সাহায্য ফ্রান্সের কোষাগার পুরোপুরি শূন্য করে দেয়, যা সরাসরি ১৭৮৯-এর ফরাসি বিপ্লব ডেকে আনে।</p>
+        <div class="gold-sep"></div>
+        <p><i class="fas fa-lightbulb"></i> <strong>মুখস্থ ট্রিক:</strong> “সপ্তবর্ষীয় যুদ্ধ → ব্রিটেন শক্তিশালী (উপনিবেশ) → ট্যাক্স বিরোধিতায় আমেরিকান বিপ্লব। একই যুদ্ধে ফ্রান্স দুর্বল ও ঋণগ্রস্ত → ফরাসি বিপ্লব।”</p>
+    </div>
+
+    <!-- দ্রুত মুখস্থ স্মৃতি ভল্ট : ৩-টি 'উপ' ফর্মুলা -->
+    <div class="memory-vault">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 25px;">
+            <div>
+                <i class="fas fa-brain" style="font-size: 2.5rem; color:#eabb6b;"></i>
+                <h2 style="font-size: 2rem;">🧠 "৩-টি উপ" – সহজে মনে রাখার কৌশল</h2>
+                <p>পরীক্ষায় এই বিশাল অধ্যায় লিখতে মাত্র <strong>৩টি শব্দ</strong> মনে রাখলেই হয়:</p>
+                <div style="margin: 25px 0;">
+                    <span class="formula-badge">১. উপনিবেশ – ব্রিটেন বনাম ফ্রান্স (আমেরিকা+ভারত)</span>
+                    <span class="formula-badge">২. উল্টো জোট – কূটনৈতিক বিপ্লব (অস্ট্রিয়া+ফ্রান্স বনাম প্রুশিয়া+ব্রিটেন)</span>
+                    <span class="formula-badge">৩. উদ্ধার – ব্র্যান্ডেনবার্গের মিরাকেল (রাশিয়ার হঠাৎ সাইড বদল) </span>
+                </div>
+                <button id="revBtn" style="background:#d9973b; border:none; padding:12px 28px; border-radius:40px; font-weight:bold; cursor:pointer;"><i class="fas fa-gun"></i> রিভিশন শট – ক্লিক করো</button>
+            </div>
+            <div style="background:#10212b; border-radius:36px; padding:20px; max-width: 280px;">
+                <i class="fas fa-hourglass-half"></i> <strong>BCS কমপ্যাক্ট নোট</strong><br>
+                📍 সময়: ১৭৫৬–১৭৬৩<br>
+                📍 জোট: ব্রিটেন+প্রুশিয়া | ফ্রান্স+অস্ট্রিয়া+রাশিয়া<br>
+                📍 সিদ্ধান্তমূলক যুদ্ধ: কুইবেক (১৭৫৯), প্লাসির (১৭৫৭)<br>
+                📍 প্যারিস চুক্তি: ব্রিটেনের আধিপত্য<br>
+                📍 ফরাসি বিপ্লব ও আমেরিকান বিপ্লবের পরোক্ষ কারণ।
+            </div>
+        </div>
+        <p style="margin-top: 32px;"><i class="fas fa-quote-left"></i> ডিপ্লোম্যাটিক ড্রাগনের শেষ কথা: “আমেরিকা, ভারত আর ইউরোপ – তিন জায়গায় লড়াই। শেষে ব্রিটেন সমুদ্রের বাদশা, ফ্রান্স বিপ্লবের দিকে। ৩-টি 'উপ' বারবার বলো – জিতবে ইতিহাসের যুদ্ধ।”</p>
+    </div>
+</main>
+
+<footer>
+    <i class="fas fa-ship" style="font-size: 2rem; color:#e2aa57;"></i>
+    <p style="margin: 12px 0 8px;">The Global Inferno : সপ্তবর্ষব্যাপী যুদ্ধ – প্রথম বৈশ্বিক সংঘাতের নিখুঁত দলিল</p>
+    <p>সাইলেশিয়া থেকে প্যারিস চুক্তি, উপনিবেশিক দ্বন্দ্ব থেকে বিপ্লবের সূচনা – সব তথ্য সংযোজিত। তুমি এই HTML সম্পাদনা করে নিজের পয়েন্ট যোগ করতে পারো।</p>
+    <small>© ১৭৫৬-১৭৬৩: ইতিহাসের ডমিনো – আজকের বিশ্ব যেখানে দাঁড়িয়ে</small>
+</footer>
+
+<script>
+    const guide = document.getElementById('dragonGuide');
+    guide.addEventListener('click', () => alert("🐉 ডিপ্লোম্যাটিক ড্রাগন বলছেন: তিনটি 'উপ' মনে রাখবেন — উপনিবেশ, উল্টো জোট, উদ্ধার (Brandenburg Miracle)। তাহলে কেন ও কীভাবে যুদ্ধ হলো, আর ফ্রান্স কেন দেউলিয়া হলো – সব পরিষ্কার!"));
+
+    const revBtn = document.getElementById('revBtn');
+    revBtn.addEventListener('click', () => alert("⚡ রিভিশন:\n✅ কারণ: সাইলেশিয়া সংকট + কূটনৈতিক বিপ্লব + উপনিবেশিক দ্বন্দ্ব।\n✅ ফল: প্যারিস চুক্তি (ব্রিটেন পায় কানাডা, ফ্লোরিডা, ভারত) → ব্রিটেনের শীর্ষতা।\n✅ ফ্রান্স ঋণগ্রস্ত → ফরাসি বিপ্লবের বীজ।\n✅ ব্রিটেনের ঋণশোধের ট্যাক্স → আমেরিকান বিপ্লব।\n✅ প্রুশিয়ার টিকে থাকা: ‘ব্র্যান্ডেনবার্গের মিরাকেল’।"));
+
+    const cards = document.querySelectorAll('.war-card, .treaty-table, .memory-vault');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+            if(e.isIntersecting){
+                e.target.style.opacity = '1';
+                e.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, { threshold: 0.1 });
+    cards.forEach(c => {
+        c.style.opacity = '0';
+        c.style.transform = 'translateY(30px)';
+        c.style.transition = '0.5s ease';
+        observer.observe(c);
+    });
+</script>
+</body>
+</html>
